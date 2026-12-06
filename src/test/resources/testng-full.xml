@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Full Suite" parallel="methods" thread-count="4">
+    <test name="Full - Auth">
+        <classes>
+            <class name="com.portfolio.qa.automation.tests.auth.LoginTest"/>
+        </classes>
+    </test>
+    <test name="Full - Navigation">
+        <classes>
+            <class name="com.portfolio.qa.automation.tests.navigation.InventoryNavigationTest"/>
+        </classes>
+    </test>
+    <test name="Full - Products">
+        <classes>
+            <class name="com.portfolio.qa.automation.tests.products.ProductTests"/>
+        </classes>
+    </test>
+    <test name="Full - Checkout">
+        <classes>
+            <class name="com.portfolio.qa.automation.tests.checkout.CheckoutFlowTest"/>
+        </classes>
+    </test>
+</suite>

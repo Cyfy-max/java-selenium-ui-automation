@@ -1,0 +1,36 @@
+# Maven / Gradle
+target/
+build/
+.gradle/
+.gradle-cache/
+.gradle-*/
+*.iml
+*.ipr
+*.iws
+out/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Allure
+allure-results/
+allure-report/
+allure-data/
+
+# Screenshots
+screenshots/
+
+# Test secrets
+.env
+.env.local
+*.secret
+credentials.json
+
+# OS
+Thumbs.db
