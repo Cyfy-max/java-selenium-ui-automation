@@ -11,6 +11,7 @@
 git clone [https://github.com/Cyfy-max/java-selenium-ui-automation.git](https://github.com/Cyfy-max/java-selenium-ui-automation.git)
 cd java-selenium-ui-automation
 mvn test
+```
 
 # SauceDemo UI Automation Framework
 
@@ -113,8 +114,6 @@ mvn allure:serve
 *   **Checkstyle**: Run `mvn checkstyle:check -Pcode-quality` to verify code compliance.
 *   **Logging**: Detailed execution logs are generated in the console and archived during CI runs.
 
-```markdown
-
 ## Test Coverage
 
 | Area / Journey | Automated Scenarios | Key Verification |
@@ -123,5 +122,3 @@ mvn allure:serve
 | Product Catalog & Sorting | Catalog load, sorting by name (A-Z / Z-A) and price (low-high / high-low) | Item count, order accuracy, price sequence |
 | Shopping Cart | Add/remove items, cart badge counter, persistence across navigation | Badge count sync, item details match |
 | Checkout End-to-End | Shipping info validation, order summary, order completion | Total calculation, confirmation message, cart reset |
-
-
