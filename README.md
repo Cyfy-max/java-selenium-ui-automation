@@ -1,3 +1,17 @@
+# Java Selenium UI Automation
+
+![Java 17](https://img.shields.io/badge/Java-17-blue.svg)
+![Selenium](https://img.shields.io/badge/Selenium-4.27.0-brightgreen.svg)
+![TestNG](https://img.shields.io/badge/TestNG-7.10.2-red.svg)
+![Allure](https://img.shields.io/badge/Allure-Report-yellowgreen.svg)
+
+## Quick Start
+
+```bash
+git clone [https://github.com/Cyfy-max/java-selenium-ui-automation.git](https://github.com/Cyfy-max/java-selenium-ui-automation.git)
+cd java-selenium-ui-automation
+mvn test
+
 # SauceDemo UI Automation Framework
 
 A production-grade, highly scalable UI test automation framework for [SauceDemo](https://www.saucedemo.com/) using **Java 17**, **Selenium 4**, and **TestNG**.
@@ -98,3 +112,16 @@ mvn allure:serve
 ## 📈 Quality Metrics
 *   **Checkstyle**: Run `mvn checkstyle:check -Pcode-quality` to verify code compliance.
 *   **Logging**: Detailed execution logs are generated in the console and archived during CI runs.
+
+```markdown
+
+## Test Coverage
+
+| Area / Journey | Automated Scenarios | Key Verification |
+| --- | --- | --- |
+| Authentication | Valid login, locked/invalid user login, logout | Session redirect, error banners, protected route guard |
+| Product Catalog & Sorting | Catalog load, sorting by name (A-Z / Z-A) and price (low-high / high-low) | Item count, order accuracy, price sequence |
+| Shopping Cart | Add/remove items, cart badge counter, persistence across navigation | Badge count sync, item details match |
+| Checkout End-to-End | Shipping info validation, order summary, order completion | Total calculation, confirmation message, cart reset |
+
+
